@@ -8,5 +8,4 @@ Se arma como capullo, crece y se abre sobre un piso espejado.
 
 ## Créditos
 
-Basado en [love-words-flower](https://github.com/Argupta99/creative-code-reels/tree/main/love-words-flower)
-de **Arpita Tech AI**, con los colores cambiados a rojo.
+
